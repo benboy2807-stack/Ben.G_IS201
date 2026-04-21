@@ -1,0 +1,217 @@
+/* Background color or image */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff5e7; /* change to any color */
+  /* OR use an image: */
+  /* background-image: url('background.jpg'); */
+  /* background-size: cover; */
+}
+
+/* HEADER BACKGROUND IMAGE */
+.main-header {
+  background-image: url(https://www.thetreecenter.com/c/uploads/2015/10/Tree_Fungus_1-copy-jpg.webp); /* change to your image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 60px 0;
+  position: relative;
+}
+
+/* DARK OVERLAY (NOT GREY) */
+.main-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 1;
+}
+
+/* CONTENT ABOVE OVERLAY */
+.header-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* NAME */
+.logo {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* NAV MENU */
+.nav-menu {
+  display: flex;
+  gap: 35px;
+}
+
+/* NAV LINKS */
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: opacity 0.2s ease;
+}
+
+.nav-menu a:hover {
+  opacity: 0.7;
+}
+
+
+/* Main layout container */
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Main content */
+main {
+  flex: 3;
+}
+
+/* Sidebar */
+aside {
+  flex: 1;
+  background: #e8e8e8;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* Image styling */
+.featured-img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  display: block;
+  margin: 20px 0;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+.featured-img {
+  width: 100%;        
+  height: auto;       
+  max-width: 600px;   
+  display: block;
+  margin: 20px auto;  
+  border-radius: 10px; 
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 700px;   /* optional: limits how big it gets */
+  margin: 20px auto;  /* centers the video */
+  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+  height: 0;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #6a3fb5;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: background 0.2s ease;
+}
+
+.back-to-top:hover {
+  background: #8e5fe0;
+}
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  background: #f5e9d2;
+  padding: 12px 20px;
+  border-radius: 12px;
+  width: fit-content;
+  margin: 0 auto; /* centers the whole bar */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4a2e6f;
+  font-weight: 600;
+}
+.sources {
+  background: #f5e9d2;
+  padding: 25px 30px;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 40px auto;
+  line-height: 1.6;
+}
+
+.sources h2 {
+  margin-bottom: 15px;
+  color: #4a2e6f;
+  font-weight: 700;
+}
+
+.sources ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sources li {
+  margin: 6px 0;
+}
+
+.sources a {
+  color: #6a3fb5;
+  text-decoration: none;
+}
+
+.sources a:hover {
+  text-decoration: underline;
+}
+.play-snake-btn {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #6a3fb5;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: 0.2s ease;
+}
+
+.play-snake-btn:hover {
+  background: #8e5fe0;
+  transform: translateY(-2px);
+}
